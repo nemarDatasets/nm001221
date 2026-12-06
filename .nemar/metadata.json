@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "The architecture of functional brain network modulated by driving under train running noise exposure",
+  "description": "Raw EEG dataset from 16 healthy adult males who performed simulated rail transit driving under four train running noise levels (50, 60, 70 and 80 dB), with four participants per condition. Each continuous 64-channel recording (59 EEG, 4 EOG, 1 ECG; 1000 Hz) begins with a 5-minute resting baseline followed by driving. The dataset supports study of functional brain network architecture under noise exposure and is a BIDS conversion of a GIN deposit.",
+  "methods_description": "Recordings were made with a Neuracle NeuSen W system at 1000 Hz using a 64-channel cap (59 EEG, 4 EOG, 1 ECG). Each session consisted of a 5-minute resting baseline followed by simulated rail transit driving under one of four noise conditions (50, 60, 70 or 80 dB). No hardware trigger markers were recorded. Some channels left unconnected on the cap were railed and marked as bad.",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
   "authors": {
     "Yashuai Zhao": {
       "orcid": "0009-0000-5827-8118",
@@ -21,6 +26,30 @@
     "Zhigang Liu": {},
     "Yifan Zhou": {}
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "Noise",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D009622"
+    },
+    {
+      "term": "Automobile Driving",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D001334"
+    },
+    {
+      "term": "functional brain network"
+    },
+    {
+      "term": "train running noise"
+    },
+    {
+      "term": "simulated driving"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.12751/g-node.8cpchz",
@@ -41,26 +70,13 @@
       "identifier": "https://nemar.org/dataset/nm001221",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "10.21105/joss.01896",
-      "identifier_type": "DOI",
-      "relation_type": "References"
-    },
-    {
-      "identifier": "10.1038/s41597-019-0104-8",
-      "identifier_type": "DOI",
-      "relation_type": "References"
     }
   ],
-  "title": "The architecture of functional brain network modulated by driving under train running noise exposure",
-  "license": "CC0-1.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "20.29 GB (20 files)"
   ],
@@ -71,31 +87,5 @@
     ".md",
     ".tsv"
   ],
-  "description": "EEG recordings from 16 participants performing simulated driving while exposed to train running noise at 50, 60, 70, or 80 dB. The data were collected to study how noise exposure modulates the architecture of functional brain networks during driving. This BIDS conversion contains 18 recordings, about 31.5 hours in total, acquired at 1000 Hz with 59 EEG, 1 ECG and 4 EOG channels.",
-  "methods_description": "EEG was recorded with a Neuracle NeuSen W system at 1000 Hz (59 EEG channels, 1 ECG channel, 4 EOG channels). Each participant performed a driving task under one noise level (50, 60, 70 or 80 dB). Original BDF files were converted to BIDS with MNE-BIDS, preserving the 24-bit signal payloads and scrubbing header identifiers.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "driving"
-    },
-    {
-      "term": "train noise"
-    },
-    {
-      "term": "functional brain network"
-    },
-    {
-      "term": "Noise",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D009622"
-    },
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
-    }
-  ],
-  "source_hash": "dbfc10eaaef8494c28f45420c1efbf65e7007acba1cb85f942ad54dedccb21e0"
+  "source_hash": "086009409ce9bcc9a22dd8cfe0c810f4f7f923d1b450299e8ade069f61054082"
 }
