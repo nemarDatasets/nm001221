@@ -30,5 +30,6 @@
     "https://doi.gin.g-node.org/10.12751/g-node.8cpchz",
     "https://doi.org/10.1371/journal.pone.0306729"
   ],
-  "HowToAcknowledge": "Please cite the original GIN deposit and PLOS ONE publication listed in SourceDatasets and ReferencesAndLinks."
+  "HowToAcknowledge": "Please cite the original GIN deposit and PLOS ONE publication listed in SourceDatasets and ReferencesAndLinks.",
+  "DatasetDOI": "10.82901/nemar.nm001221"
 }
