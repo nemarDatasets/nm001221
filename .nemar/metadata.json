@@ -1,0 +1,101 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Yashuai Zhao": {
+      "orcid": "0009-0000-5827-8118",
+      "affiliations": [
+        {
+          "name": "School of Urban Rail Transportation, Shanghai University of Engineering Science, Shanghai, P.R.China."
+        }
+      ]
+    },
+    "Yuanchun Huang": {
+      "orcid": "0000-0003-0895-5891",
+      "affiliations": [
+        {
+          "name": "School of Urban Rail Transportation, Shanghai University of Engineering Science, Shanghai, P.R.China."
+        }
+      ]
+    },
+    "Zhigang Liu": {},
+    "Yifan Zhou": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.12751/g-node.8cpchz",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1371/journal.pone.0306729",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001221",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001221",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.21105/joss.01896",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "10.1038/s41597-019-0104-8",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    }
+  ],
+  "title": "The architecture of functional brain network modulated by driving under train running noise exposure",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "20.29 GB (20 files)"
+  ],
+  "formats": [
+    ".bdf",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv"
+  ],
+  "description": "EEG recordings from 16 participants performing simulated driving while exposed to train running noise at 50, 60, 70, or 80 dB. The data were collected to study how noise exposure modulates the architecture of functional brain networks during driving. This BIDS conversion contains 18 recordings, about 31.5 hours in total, acquired at 1000 Hz with 59 EEG, 1 ECG and 4 EOG channels.",
+  "methods_description": "EEG was recorded with a Neuracle NeuSen W system at 1000 Hz (59 EEG channels, 1 ECG channel, 4 EOG channels). Each participant performed a driving task under one noise level (50, 60, 70 or 80 dB). Original BDF files were converted to BIDS with MNE-BIDS, preserving the 24-bit signal payloads and scrubbing header identifiers.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "driving"
+    },
+    {
+      "term": "train noise"
+    },
+    {
+      "term": "functional brain network"
+    },
+    {
+      "term": "Noise",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D009622"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    }
+  ],
+  "source_hash": "dbfc10eaaef8494c28f45420c1efbf65e7007acba1cb85f942ad54dedccb21e0"
+}
