@@ -1,0 +1,20 @@
+{
+  "TaskName": "driving50dB",
+  "Manufacturer": "Neuracle",
+  "PowerLineFrequency": 50.0,
+  "SamplingFrequency": 1000.0,
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 5656.999,
+  "RecordingType": "continuous",
+  "EEGReference": "n/a",
+  "EEGGround": "n/a",
+  "EEGPlacementScheme": "based on the extended 10/20 system",
+  "EEGChannelCount": 59,
+  "EOGChannelCount": 4,
+  "ECGChannelCount": 1,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "ManufacturersModelName": "NeuSen W",
+  "TaskDescription": "Simulated rail transit driving under 50dB driving noise exposure (5 min resting + 90 min driving simulation)."
+}

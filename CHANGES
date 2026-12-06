@@ -1,0 +1,2 @@
+1.0.0 2026-12-06
+  - Initial clean BIDS release (CC0-1.0) converted from all 18 BioSemi/Neuracle BDF recordings with header PII stripped.
