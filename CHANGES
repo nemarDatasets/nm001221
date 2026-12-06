@@ -1,2 +1,6 @@
+1.0.1 2026-12-06
+  - Corrected participants.tsv sex from 'F' to 'M' across all 16 participants to match PMC11326564 (16 healthy males aged 21-25; upstream BDF headers carried placeholder 'F').
+  - Flagged railed constant (-8388608 INT24_MIN) channels as status='bad' with status_description across all *_channels.tsv files, and populated low_cutoff=0.0 Hz / high_cutoff=250.0 Hz plus HardwareFilters from BDF prefilt headers.
+  - Updated README (Neuracle NeuSen W hardware, cohort demographics, 33 analyzed vs 64 cap channels, sub-12/sub-13 split runs, upstream header reuse note, excluded GIN files, absence of triggers/events.tsv, and derivatives/neuralreport/ documentation).
 1.0.0 2026-12-06
-  - Initial clean BIDS release (CC0-1.0) converted from all 18 BioSemi/Neuracle BDF recordings with header PII stripped.
+  - Initial clean BIDS release (CC0-1.0) converted from all 18 Neuracle NeuSen W BDF recordings with header PII stripped.

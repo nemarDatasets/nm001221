@@ -16,5 +16,15 @@
   "MiscChannelCount": 0,
   "TriggerChannelCount": 0,
   "ManufacturersModelName": "NeuSen W",
-  "TaskDescription": "Simulated rail transit driving under 50dB driving noise exposure (5 min resting + 90 min driving simulation)."
+  "TaskDescription": "Simulated rail transit driving under 50dB driving noise exposure (5 min resting + 90 min driving simulation).",
+  "HardwareFilters": {
+    "HighpassFilter": {
+      "CutoffFrequency": 0.0,
+      "Description": "DC coupled (BDF header prefiltering: HP: DC)"
+    },
+    "LowpassFilter": {
+      "CutoffFrequency": 250.0,
+      "Description": "Lowpass filter at 250 Hz (BDF header prefiltering: LP: 250)"
+    }
+  }
 }
