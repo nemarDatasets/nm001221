@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "The architecture of functional brain network modulated by driving under train running noise exposure",
-  "description": "Raw EEG dataset from 16 healthy adult male participants performing simulated rail transit driving under four train running noise levels (50, 60, 70 and 80 dB). Each continuous 64-channel recording (59 EEG, 4 EOG, 1 ECG; 1000 Hz) begins with a 5-minute resting baseline. The data support analysis of functional brain network architecture modulated by driving under noise exposure and were converted to BIDS from the original GIN deposit.",
-  "methods_description": "Recordings were acquired with a Neuracle NeuSen W system at 1000 Hz using a 64-channel cap (59 EEG, 4 EOG, 1 ECG) with a hardware bandpass of DC to 250 Hz. Each session consisted of a 5-minute resting baseline followed by simulated rail transit driving under one of four noise conditions (50, 60, 70 or 80 dB), with four participants per condition and no hardware trigger markers.",
+  "description": "Raw EEG dataset of 16 healthy adult male participants performing simulated rail transit driving under four train running noise levels (50, 60, 70 and 80 dB), with four participants per condition. Each continuous 64-channel recording (59 EEG, 4 EOG, 1 ECG; 1000 Hz) begins with a 5-minute resting baseline followed by the driving task. The data were used to study the architecture of functional brain networks modulated by driving under noise exposure, and were converted to BIDS from the original GIN deposit.",
+  "methods_description": "EEG was recorded with a Neuracle NeuSen W system at 1000 Hz using 64 channels (59 EEG, 4 EOG, 1 ECG) with a hardware band of DC to 250 Hz. Each recording included a 5-minute resting baseline followed by simulated rail transit driving under one of four noise conditions (50, 60, 70 or 80 dB). No hardware trigger markers were recorded.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -34,10 +34,10 @@
       "term": "functional brain network"
     },
     {
-      "term": "Aggressive Driving",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D000077314"
+      "term": "driving"
+    },
+    {
+      "term": "train noise"
     },
     {
       "term": "Noise",
@@ -45,10 +45,7 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D009622"
     },
     {
-      "term": "train running noise"
-    },
-    {
-      "term": "rail transit driving simulation"
+      "term": "resting state"
     }
   ],
   "related_identifiers": [
@@ -86,7 +83,8 @@
     ".html",
     ".json",
     ".md",
-    ".tsv"
+    ".tsv",
+    ".yml"
   ],
-  "source_hash": "e550d78c1b1ab041940e7f485e11b1529f52796dad790e551c9ca573e28062cd"
+  "source_hash": "fe94e14c17971188dbdb2b5af2575a13ac10537b55f2e4a3b251f69068f2df02"
 }
